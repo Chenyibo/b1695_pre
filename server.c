@@ -5,7 +5,7 @@
 #include <unistd.h>
 #include <stdlib.h>
 #include <pthread.h>
-#include <bits/getopt_core.h>
+#include <getopt.h>
 #include <ctype.h>
 #define QUEUE_SIZE 16
 #define DEFAULT_DIRECTORY "./testdict.txt"
